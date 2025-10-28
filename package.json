@@ -1,5 +1,5 @@
 {
-  "name": "mcp-hacker-news",
+  "name": "@iflow-mcp/mcp-hacker-news",
   "version": "1.0.3",
   "description": "Hacker News MCP Server",
   "main": "dist/index.js",
